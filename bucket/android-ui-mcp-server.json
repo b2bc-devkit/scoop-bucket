@@ -1,0 +1,23 @@
+{
+    "version": "3.2.1",
+    "description": "Android MCP server with UI automation, WebView support, OCR and image recognition",
+    "homepage": "https://github.com/b2bc-devkit/android-ui-mcp-server",
+    "license": "GPL-3.0-or-later",
+    "url": "https://github.com/b2bc-devkit/android-ui-mcp-server/releases/download/v3.2.1/Android-UI-MCP-Server-3.2.1-windows-x64.zip",
+    "hash": "sha256:ea6e8688bd09c268244214d2b5669788e1951b541272bfe6f07beb8e9a86e6c8",
+    "bin": "android-mcp-proxy.exe",
+    "shortcuts": [
+        [
+            "android-ui-mcp-server.exe",
+            "Android UI MCP Server"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/b2bc-devkit/android-ui-mcp-server/releases/download/v$version/Android-UI-MCP-Server-$version-windows-x64.zip"
+    },
+    "notes": [
+        "Requires the WebView2 Runtime (preinstalled on Windows 11 and most Windows 10 systems).",
+        "Start the tray app from the Start Menu shortcut, then point your MCP client at android-mcp-proxy."
+    ]
+}
