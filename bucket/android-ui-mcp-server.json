@@ -1,5 +1,5 @@
 {
-    "version": "3.2.16",
+    "version": "3.2.17",
     "description": "Android MCP server with UI automation, WebView support, OCR and image recognition",
     "homepage": "https://github.com/b2bc-devkit/android-ui-mcp-server",
     "license": "GPL-3.0-or-later",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/b2bc-devkit/android-ui-mcp-server/releases/download/v3.2.16/Android-UI-MCP-Server-3.2.16-windows-x64.zip",
-            "hash": "46f654204d3fb58cdbbf0729337a97142e96e6b37c76a301a79e23746d6923bb"
+            "url": "https://github.com/b2bc-devkit/android-ui-mcp-server/releases/download/v3.2.17/Android-UI-MCP-Server-3.2.17-windows-x64.zip",
+            "hash": "3d62c144a79f6031e19a0dc1620945e253f6f1333bdeb0beaad3dcfea00949f8"
         }
     },
     "bin": "android-mcp-proxy.exe",
